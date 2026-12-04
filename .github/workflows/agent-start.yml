@@ -1,0 +1,42 @@
+name: Modular agent start
+on:
+  push:
+    branches: [main]
+    paths:
+      - tools/agent_start.py
+      - tools/test_agent_start.py
+      - .github/workflows/agent-start.yml
+  schedule:
+    - cron: '37 * * * *'
+  workflow_dispatch:
+concurrency:
+  group: kuiper-agent-start
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test modular entry point
+        run: python -m unittest discover -s tools -p test_agent_start.py -v
+      - name: Resolve public source identities
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python tools/agent_start.py
+      - name: Persist only changed agent index
+        run: |
+          git config user.name kuiper-agent-start
+          git config user.email actions@users.noreply.github.com
+          git add agents/START.json agents/START.md agents/START.html
+          git diff --cached --quiet && exit 0
+          git commit -m "agent-start: refresh public source identities"
+          git pull --rebase origin main
+          git push origin HEAD:main

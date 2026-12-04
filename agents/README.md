@@ -1,0 +1,2 @@
+# Modular agent start
+Use the existing Kuiper engine for full measurements. This small module resolves selected public repositories and exact file paths by full commit/tree/blob SHA, hourly or manually. No new estate database, no automatic production promotions. Output is deterministic for unchanged source identities. Raw URLs are canonical for freshness; Pages may lag. The module fails closed if any selected source or file cannot be verified. Run `python -m unittest discover -s tools -p test_agent_start.py -v` then `python tools/agent_start.py`.
