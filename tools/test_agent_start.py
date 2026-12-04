@@ -24,3 +24,16 @@ class AgentStartTests(unittest.TestCase):
             return {"type":"dir"} if "/contents/" in path else self.mock(path)
         with self.assertRaises(ValueError):
             a.collect(get)
+
+    def test_static_complete(self):
+        rows=a.collect(self.mock)
+        out=a.render(rows)
+        self.assertEqual(out["START.html"],out["index.html"])
+        self.assertNotIn(b"<script",out["index.html"])
+        for row in rows:
+            for key in ("commit","tree","branch","commit_time"):
+                self.assertIn(row[key].encode(),out["index.html"])
+            for file in row["files"]:
+                for key in ("path","blob","raw_url"):
+                    self.assertIn(file[key].encode(),out["index.html"])
+                self.assertIn(file["raw_url"].encode(),out["START.md"])

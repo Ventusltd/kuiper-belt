@@ -67,12 +67,12 @@ def render(rows):
     for r in rows:
         lines.append("## "+r["repository"]+" ("+r["branch"]+")\nCommit: "+r["commit"]+"\nTree: "+r["tree"]+"\nCommit time: "+r["commit_time"])
         for f in r["files"]:
-            lines.append("- "+f["path"]+" | "+f["blob"]+" | "+f["url"])
+            lines.append("- "+f["path"]+" | "+f["blob"]+" | "+f["url"]+" | raw: "+f["raw_url"])
     md="\n\n".join(lines)+"\n"
     h=html.escape
-    body="".join("<section><h2>"+h(r["repository"])+"</h2><p>Commit <code>"+h(r["commit"])+"</code> · "+h(r["commit_time"])+"</p><ul>"+"".join('<li><a href="'+h(f["url"],quote=True)+'">'+h(f["path"])+"</a></li>" for f in r["files"])+"</ul></section>" for r in rows)
-    page='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kuiper modular agent start</title><style>body{background:#000;color:#fff;font:16px/1.6 monospace;max-width:960px;margin:32px auto;padding:0 20px}a{color:#66ccff}code{overflow-wrap:anywhere}section{border-top:1px solid #333}h2{font-size:18px}</style></head><body><header><p style="color:#66ccff">GLOBALGRID2050 / KUIPER</p><h1>Modular agent start</h1><p>One source directory for Gemini, Claude and ChatGPT. Default-branch observations, not production acceptance.</p><p><a href="../">Kuiper</a> · <a href="START.json">JSON</a> · <a href="START.md">Markdown</a> · <a href="'+RAW+'START.md">Latest raw text</a></p><p>SHA-256: <code>'+digest+'</code></p></header><main>'+body+'</main></body></html>\n'
-    return {"START.json":data,"START.md":md.encode(),"START.html":page.encode()}
+    body="".join("<section><h2>"+h(r["repository"])+"</h2><p>Branch: "+h(r["branch"])+" · Commit time: "+h(r["commit_time"])+"</p><p>Commit <code>"+h(r["commit"])+"</code><br>Tree <code>"+h(r["tree"])+"</code></p><ul>"+"".join('<li><a href="'+h(f["url"],quote=True)+'">'+h(f["path"])+'</a><br>Blob <code>'+h(f["blob"])+'</code><br><a href="'+h(f["raw_url"],quote=True)+'">Pinned raw source</a><br><code>'+h(f["raw_url"])+'</code></li>' for f in r["files"])+"</ul></section>" for r in rows)
+    page='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kuiper modular agent start</title><meta name="description" content="Canonical public engineering source keys for Gemini, Claude and ChatGPT"><link rel="canonical" href="https://ventusltd.github.io/kuiper-belt/agents/"><style>body{background:#000;color:#fff;font:16px/1.6 monospace;max-width:960px;margin:32px auto;padding:0 20px}a{color:#66ccff}code{overflow-wrap:anywhere}section{border-top:1px solid #333}li{margin:12px 0}h2{font-size:18px}</style></head><body><header><p style="color:#66ccff">GLOBALGRID2050 / KUIPER</p><h1>Modular agent start</h1><p>One source directory for Gemini, Claude and ChatGPT. Default-branch observations, not production acceptance. Pages may lag; use raw text for the most recent committed index.</p><p><a href="../">Kuiper</a> · <a href="START.json">JSON</a> · <a href="START.md">Markdown</a> · <a href="'+RAW+'START.md">Latest raw text</a></p><p>SHA-256: <code>'+digest+'</code></p></header><main>'+body+'</main></body></html>\n'
+    return {"START.json":data,"START.md":md.encode(),"START.html":page.encode(),"index.html":page.encode()}
 
 def main():
     from check_proof import leaks
