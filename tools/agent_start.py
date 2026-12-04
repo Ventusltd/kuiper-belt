@@ -53,7 +53,7 @@ def collect(get=api):
             f = get("repos/"+OWNER+"/"+name+"/contents/"+quote(path,safe="/")+"?ref="+key)
             if f.get("type") != "file" or f.get("path") != path or not SHA.fullmatch(f.get("sha","")):
                 raise ValueError("invalid source file: "+path)
-            files.append({"path":path,"blob":f["sha"],"url":"https://github.com/"+OWNER+"/"+name+"/blob/"+key+"/"+path})
+            files.append({"path":path,"blob":f["sha"],"url":"https://github.com/"+OWNER+"/"+name+"/blob/"+key+"/"+path,"raw_url":"https://raw.githubusercontent.com/"+OWNER+"/"+name+"/"+key+"/"+path})
         rows.append({"repository":OWNER+"/"+name,"branch":branch,"commit":key,"tree":tree,"commit_time":stamp,"files":files})
     return rows
 
