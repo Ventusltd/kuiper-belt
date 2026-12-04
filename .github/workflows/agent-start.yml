@@ -5,6 +5,15 @@ on:
     paths:
       - tools/agent_start.py
       - tools/test_agent_start.py
+      - tools/agent_active.py
+      - tools/test_agent_active.py
+      - .github/workflows/agent-start.yml
+  pull_request:
+    branches: [main]
+    paths:
+      - tools/agent_start.py
+      - tools/agent_active.py
+      - tools/test_agent_active.py
       - .github/workflows/agent-start.yml
   schedule:
     - cron: '37 * * * *'
@@ -25,22 +34,26 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.event_name == 'pull_request' && github.sha || 'main' }}
           fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - name: Test modular entry point
         run: python -m unittest discover -s tools -p test_agent_start.py -v
+      - name: Test active observations
+        run: python -m unittest discover -s tools -p test_agent_active.py -v
       - name: Resolve public source identities
+        if: github.event_name != 'pull_request'
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python tools/agent_start.py
       - name: Persist only changed agent index
+        if: github.event_name != 'pull_request'
         run: |
           git config user.name kuiper-agent-start
           git config user.email actions@users.noreply.github.com
-          git add agents/START.json agents/START.md agents/START.html agents/index.html
+          git add agents/START.json agents/START.md agents/START.html agents/index.html agents/ACTIVE.json agents/ACTIVE.md
           git diff --cached --quiet && exit 0
           git commit -m "agent-start: refresh public source identities"
           git pull --rebase --autostash origin main
