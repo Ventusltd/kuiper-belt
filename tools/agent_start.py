@@ -30,8 +30,17 @@ def api(path):
     if os.environ.get("GITHUB_TOKEN"):
         headers["Authorization"] = "Bearer " + os.environ["GITHUB_TOKEN"]
     req = urllib.request.Request("https://api.github.com/" + path, headers=headers)
-    with urllib.request.urlopen(req, timeout=30) as response:
-        return json.load(response)
+    from urllib.error import HTTPError
+    try:
+        with urllib.request.urlopen(req, timeout=15) as response:
+            return json.load(response)
+    except HTTPError as exc:
+        if exc.code not in (403,404) or "Authorization" not in headers:
+            raise
+        headers.pop("Authorization")
+        req=urllib.request.Request("https://api.github.com/" + path,headers=headers)
+        with urllib.request.urlopen(req, timeout=15) as response:
+            return json.load(response)
 
 def collect(get=api):
     rows = []
@@ -76,7 +85,12 @@ def render(rows):
 
 def main():
     from check_proof import leaks
-    outputs=render(collect())
+    import agent_active
+    rows=collect()
+    outputs=render(rows)
+    active=agent_active.render(agent_active.collect(rows,api))
+    outputs.update(active)
+    outputs["index.html"]=agent_active.inline(outputs["index.html"],active)
     if any(leaks(x.decode()) for x in outputs.values()):
         raise ValueError("privacy guard refused publication")
     target=ROOT/"agents"
