@@ -1,0 +1,165 @@
+{
+  "schema": "kuiper.agent-start.v1",
+  "scope": "public default branch source identities; not deployment or acceptance",
+  "sources": [
+    {
+      "branch": "main",
+      "commit": "fcfe71dac4f61707cc9d03bb033c154f3fa02ae4",
+      "commit_time": "2026-12-04T13:16:25Z",
+      "files": [
+        {
+          "blob": "98fd74ad62673c8412f8252826748fa0a79368f4",
+          "path": "context/ACTIVE_TASKS.md",
+          "raw_url": "https://raw.githubusercontent.com/Ventusltd/gemini/fcfe71dac4f61707cc9d03bb033c154f3fa02ae4/context/ACTIVE_TASKS.md",
+          "url": "https://github.com/Ventusltd/gemini/blob/fcfe71dac4f61707cc9d03bb033c154f3fa02ae4/context/ACTIVE_TASKS.md"
+        }
+      ],
+      "repository": "Ventusltd/gemini",
+      "tree": "eee8b296885523534f8d71eb0587b830e20b3352"
+    },
+    {
+      "branch": "main",
+      "commit": "b194587c4252e21658f9abc3ecbdedfd39153a74",
+      "commit_time": "2026-12-04T13:07:43Z",
+      "files": [
+        {
+          "blob": "d797e80d4c5f18956f98ad4825d9905d5bb2f8ab",
+          "path": "index.html",
+          "raw_url": "https://raw.githubusercontent.com/Ventusltd/globalgrid2050/b194587c4252e21658f9abc3ecbdedfd39153a74/index.html",
+          "url": "https://github.com/Ventusltd/globalgrid2050/blob/b194587c4252e21658f9abc3ecbdedfd39153a74/index.html"
+        }
+      ],
+      "repository": "Ventusltd/globalgrid2050",
+      "tree": "ec06af05144925ccf255eed82a5e0211ddfbd2b8"
+    },
+    {
+      "branch": "main",
+      "commit": "f944f8dcbc09cd09c0895f0126682ec241cd576f",
+      "commit_time": "2026-12-04T02:22:05Z",
+      "files": [
+        {
+          "blob": "e276d7ee32243b731eb4db1cdaf2f720da4c9dbc",
+          "path": "tools/satnav/track/recorder.mjs",
+          "raw_url": "https://raw.githubusercontent.com/Ventusltd/gridatlas/f944f8dcbc09cd09c0895f0126682ec241cd576f/tools/satnav/track/recorder.mjs",
+          "url": "https://github.com/Ventusltd/gridatlas/blob/f944f8dcbc09cd09c0895f0126682ec241cd576f/tools/satnav/track/recorder.mjs"
+        },
+        {
+          "blob": "d10d92161c141e360eccf25e3d3221c476fb9503",
+          "path": "tools/satnav/walk/gate/handoff.mjs",
+          "raw_url": "https://raw.githubusercontent.com/Ventusltd/gridatlas/f944f8dcbc09cd09c0895f0126682ec241cd576f/tools/satnav/walk/gate/handoff.mjs",
+          "url": "https://github.com/Ventusltd/gridatlas/blob/f944f8dcbc09cd09c0895f0126682ec241cd576f/tools/satnav/walk/gate/handoff.mjs"
+        }
+      ],
+      "repository": "Ventusltd/gridatlas",
+      "tree": "ee0c68ded9eeb1cb96acf599b97dbc7449858a5e"
+    },
+    {
+      "branch": "main",
+      "commit": "076c41d102681122581f1cc6cd06f37982a1fa42",
+      "commit_time": "2026-12-04T04:16:08Z",
+      "files": [
+        {
+          "blob": "be7343585fa34776159aa278af804edfa1284794",
+          "path": "SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json",
+          "raw_url": "https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/076c41d102681122581f1cc6cd06f37982a1fa42/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json",
+          "url": "https://github.com/Ventusltd/neural-link-between-agents/blob/076c41d102681122581f1cc6cd06f37982a1fa42/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json"
+        }
+      ],
+      "repository": "Ventusltd/neural-link-between-agents",
+      "tree": "e9bdf16e45c8e1bb19823fc498d5e0b084e4bed5"
+    },
+    {
+      "branch": "main",
+      "commit": "27f6cdd62c34d733fa14c5b093e65339902db677",
+      "commit_time": "2026-12-04T13:07:50Z",
+      "files": [
+        {
+          "blob": "de03a566ecea0b3cba39c81b077ee20f3b240917",
+          "path": "registry/kernel.json",
+          "raw_url": "https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/27f6cdd62c34d733fa14c5b093e65339902db677/registry/kernel.json",
+          "url": "https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/27f6cdd62c34d733fa14c5b093e65339902db677/registry/kernel.json"
+        },
+        {
+          "blob": "6e9f5754fe6a08aa5b6415c33e7dfc2c073a17f1",
+          "path": "registry/graph_latest.json",
+          "raw_url": "https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/27f6cdd62c34d733fa14c5b093e65339902db677/registry/graph_latest.json",
+          "url": "https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/27f6cdd62c34d733fa14c5b093e65339902db677/registry/graph_latest.json"
+        }
+      ],
+      "repository": "Ventusltd/registry_of_all_content_in_repos_and_dependencies",
+      "tree": "3db0e75ddb408729ba51da1fc5de5945f50cda3d"
+    },
+    {
+      "branch": "main",
+      "commit": "ea69138ca5d5a9632233220e5cbe1cd3f1c83432",
+      "commit_time": "2026-11-29T20:06:53Z",
+      "files": [
+        {
+          "blob": "2aa21cbeff6219caf2f94cd7b23b59eb32a3f0ff",
+          "path": "scope/index.html",
+          "raw_url": "https://raw.githubusercontent.com/Ventusltd/satnav/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html",
+          "url": "https://github.com/Ventusltd/satnav/blob/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html"
+        }
+      ],
+      "repository": "Ventusltd/satnav",
+      "tree": "399a9ad60329a9ad8ad9e7f52ff27e378e064356"
+    },
+    {
+      "branch": "main",
+      "commit": "64c2ff737eb6429acfe324fba8c059d94e74dda9",
+      "commit_time": "2026-12-04T09:38:15Z",
+      "files": [
+        {
+          "blob": "4c62805c441f6aab92015abb154a814f4b742735",
+          "path": "AI_NEW_REPO_MEMORY_LOADER.md",
+          "raw_url": "https://raw.githubusercontent.com/Ventusltd/spiders/64c2ff737eb6429acfe324fba8c059d94e74dda9/AI_NEW_REPO_MEMORY_LOADER.md",
+          "url": "https://github.com/Ventusltd/spiders/blob/64c2ff737eb6429acfe324fba8c059d94e74dda9/AI_NEW_REPO_MEMORY_LOADER.md"
+        },
+        {
+          "blob": "a92448e75a6a0832291a0ec32450b776034ce439",
+          "path": "species/genome-spider/receipts/LATEST.json",
+          "raw_url": "https://raw.githubusercontent.com/Ventusltd/spiders/64c2ff737eb6429acfe324fba8c059d94e74dda9/species/genome-spider/receipts/LATEST.json",
+          "url": "https://github.com/Ventusltd/spiders/blob/64c2ff737eb6429acfe324fba8c059d94e74dda9/species/genome-spider/receipts/LATEST.json"
+        }
+      ],
+      "repository": "Ventusltd/spiders",
+      "tree": "6b73d09f635d060736afbd6bf374154c4b2a8eca"
+    },
+    {
+      "branch": "main",
+      "commit": "1a2433bd5605e0beb36bc88eb0738d73ee0b2c5c",
+      "commit_time": "2026-11-29T20:05:19Z",
+      "files": [
+        {
+          "blob": "14f9e6991c887b970849085eba2f006041f73217",
+          "path": "data/satnav-source-contracts.json",
+          "raw_url": "https://raw.githubusercontent.com/Ventusltd/vedic-/1a2433bd5605e0beb36bc88eb0738d73ee0b2c5c/data/satnav-source-contracts.json",
+          "url": "https://github.com/Ventusltd/vedic-/blob/1a2433bd5605e0beb36bc88eb0738d73ee0b2c5c/data/satnav-source-contracts.json"
+        },
+        {
+          "blob": "7b100d3edcaae9c7895abb17ebbb7dec742b5eab",
+          "path": "docs/PAGED-COMMAND-REUSE.md",
+          "raw_url": "https://raw.githubusercontent.com/Ventusltd/vedic-/1a2433bd5605e0beb36bc88eb0738d73ee0b2c5c/docs/PAGED-COMMAND-REUSE.md",
+          "url": "https://github.com/Ventusltd/vedic-/blob/1a2433bd5605e0beb36bc88eb0738d73ee0b2c5c/docs/PAGED-COMMAND-REUSE.md"
+        }
+      ],
+      "repository": "Ventusltd/vedic-",
+      "tree": "25a5068fa2b80c1667a91b3135c52ab84ea79aa4"
+    },
+    {
+      "branch": "main",
+      "commit": "ad566356a44e006682e956483d569f31ddbb9630",
+      "commit_time": "2026-11-29T15:10:36Z",
+      "files": [
+        {
+          "blob": "c0c9103f9198d2e8c76221fdc5138ad1e1f1da73",
+          "path": "deeplink/contract.js",
+          "raw_url": "https://raw.githubusercontent.com/Ventusltd/ventus-grid-engine/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js",
+          "url": "https://github.com/Ventusltd/ventus-grid-engine/blob/ad566356a44e006682e956483d569f31ddbb9630/deeplink/contract.js"
+        }
+      ],
+      "repository": "Ventusltd/ventus-grid-engine",
+      "tree": "518d1e81b8807f4103896468f6a8296d256a4756"
+    }
+  ]
+}
