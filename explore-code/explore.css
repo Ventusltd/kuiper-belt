@@ -1,0 +1,7 @@
+body{background:#000;color:#eee;font:15px/1.55 ui-monospace,Menlo,Consolas,monospace;margin:0}
+header,nav,footer,main{max-width:1100px;margin:0 auto;padding:0 18px}a{color:#66ccff}
+.brand{color:#66ccff;margin:22px 0 4px}h1{font-size:22px;margin:4px 0 8px}h2{font-size:15px;margin:26px 0 6px;
+overflow-wrap:anywhere}nav{display:flex;gap:18px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px;
+border-bottom:1px solid #333}.k{color:#999;font-size:12px;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%;font-size:13px}
+td,th{border-bottom:1px solid #222;padding:5px 8px;text-align:left;vertical-align:top}th{color:#66ccff}
+li{margin:10px 0}p{max-width:900px}:target{outline:1px solid #66ccff}
