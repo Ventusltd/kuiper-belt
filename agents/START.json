@@ -4,18 +4,18 @@
   "sources": [
     {
       "branch": "main",
-      "commit": "d65cb4c4266b2dda3a0578a1fd39706a0f440ac7",
-      "commit_time": "2026-12-04T17:47:12Z",
+      "commit": "bf5d9f7de72c07ce57ec64864ac5181cc46c8381",
+      "commit_time": "2026-12-05T10:34:18Z",
       "files": [
         {
           "blob": "ad4a941ce40f1feae6e8ec5881040cdf9e82ebc7",
           "path": "context/ACTIVE_TASKS.md",
-          "raw_url": "https://raw.githubusercontent.com/Ventusltd/gemini/d65cb4c4266b2dda3a0578a1fd39706a0f440ac7/context/ACTIVE_TASKS.md",
-          "url": "https://github.com/Ventusltd/gemini/blob/d65cb4c4266b2dda3a0578a1fd39706a0f440ac7/context/ACTIVE_TASKS.md"
+          "raw_url": "https://raw.githubusercontent.com/Ventusltd/gemini/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md",
+          "url": "https://github.com/Ventusltd/gemini/blob/bf5d9f7de72c07ce57ec64864ac5181cc46c8381/context/ACTIVE_TASKS.md"
         }
       ],
       "repository": "Ventusltd/gemini",
-      "tree": "4016364e537af050b259dd8997a8207f9977709b"
+      "tree": "57033045ea7a6f3f46b9c73d81f7116d7a088472"
     },
     {
       "branch": "main",
@@ -70,24 +70,24 @@
     },
     {
       "branch": "main",
-      "commit": "27f6cdd62c34d733fa14c5b093e65339902db677",
-      "commit_time": "2026-12-04T13:07:50Z",
+      "commit": "2205a7abf98723f320f00aa4a0f6b648cf7109df",
+      "commit_time": "2026-12-05T10:34:38Z",
       "files": [
         {
           "blob": "de03a566ecea0b3cba39c81b077ee20f3b240917",
           "path": "registry/kernel.json",
-          "raw_url": "https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/27f6cdd62c34d733fa14c5b093e65339902db677/registry/kernel.json",
-          "url": "https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/27f6cdd62c34d733fa14c5b093e65339902db677/registry/kernel.json"
+          "raw_url": "https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json",
+          "url": "https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/kernel.json"
         },
         {
           "blob": "6e9f5754fe6a08aa5b6415c33e7dfc2c073a17f1",
           "path": "registry/graph_latest.json",
-          "raw_url": "https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/27f6cdd62c34d733fa14c5b093e65339902db677/registry/graph_latest.json",
-          "url": "https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/27f6cdd62c34d733fa14c5b093e65339902db677/registry/graph_latest.json"
+          "raw_url": "https://raw.githubusercontent.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json",
+          "url": "https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies/blob/2205a7abf98723f320f00aa4a0f6b648cf7109df/registry/graph_latest.json"
         }
       ],
       "repository": "Ventusltd/registry_of_all_content_in_repos_and_dependencies",
-      "tree": "3db0e75ddb408729ba51da1fc5de5945f50cda3d"
+      "tree": "38ac9020e4d8ac1e15ed2626410c972bb09ea0af"
     },
     {
       "branch": "main",
@@ -106,24 +106,24 @@
     },
     {
       "branch": "main",
-      "commit": "a8b790d2a39df26568386182a36b04c473b0c57b",
-      "commit_time": "2026-12-05T02:52:42Z",
+      "commit": "806e2f969d6e8098ca6c063d6670d9e6383685f6",
+      "commit_time": "2026-12-05T11:47:26Z",
       "files": [
         {
           "blob": "4c62805c441f6aab92015abb154a814f4b742735",
           "path": "AI_NEW_REPO_MEMORY_LOADER.md",
-          "raw_url": "https://raw.githubusercontent.com/Ventusltd/spiders/a8b790d2a39df26568386182a36b04c473b0c57b/AI_NEW_REPO_MEMORY_LOADER.md",
-          "url": "https://github.com/Ventusltd/spiders/blob/a8b790d2a39df26568386182a36b04c473b0c57b/AI_NEW_REPO_MEMORY_LOADER.md"
+          "raw_url": "https://raw.githubusercontent.com/Ventusltd/spiders/806e2f969d6e8098ca6c063d6670d9e6383685f6/AI_NEW_REPO_MEMORY_LOADER.md",
+          "url": "https://github.com/Ventusltd/spiders/blob/806e2f969d6e8098ca6c063d6670d9e6383685f6/AI_NEW_REPO_MEMORY_LOADER.md"
         },
         {
           "blob": "a92448e75a6a0832291a0ec32450b776034ce439",
           "path": "species/genome-spider/receipts/LATEST.json",
-          "raw_url": "https://raw.githubusercontent.com/Ventusltd/spiders/a8b790d2a39df26568386182a36b04c473b0c57b/species/genome-spider/receipts/LATEST.json",
-          "url": "https://github.com/Ventusltd/spiders/blob/a8b790d2a39df26568386182a36b04c473b0c57b/species/genome-spider/receipts/LATEST.json"
+          "raw_url": "https://raw.githubusercontent.com/Ventusltd/spiders/806e2f969d6e8098ca6c063d6670d9e6383685f6/species/genome-spider/receipts/LATEST.json",
+          "url": "https://github.com/Ventusltd/spiders/blob/806e2f969d6e8098ca6c063d6670d9e6383685f6/species/genome-spider/receipts/LATEST.json"
         }
       ],
       "repository": "Ventusltd/spiders",
-      "tree": "bef15cb1b85bef5d15eb95ce9f2351df2fde4e09"
+      "tree": "0dae231f180faa270f154e12696752e33feac56c"
     },
     {
       "branch": "main",
