@@ -1,3 +1,7 @@
+# SUPERSEDED
+
+> This link-only edition is kept as history. The full, current Explore Code (code as text, descriptions, topic and repository text files for agents) starts at https://ventusltd.github.io/cosmic/explore-code/llms.txt
+
 # Explore Code (GlobalGrid2050 / Kuiper)
 
 > 1,201,305 lines of unique code from 69 public Ventusltd repositories in 659 static section pages of 1000-2000 lines. Each page lists files keyed repo@commit path:from-to with blob SHA and a pinned raw.githubusercontent.com link (plain text). Cut 2026-12-05T00:04:25+00:00.

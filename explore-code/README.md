@@ -1,3 +1,5 @@
+> **Superseded.** The full, current Explore Code is built by GitHub Actions in [Ventusltd/cosmic](https://github.com/Ventusltd/cosmic/tree/main/tools/explore) and published at https://ventusltd.github.io/cosmic/explore-code/. This link-only edition (5 December 2026) is kept as history; `tools/explore_code.py` here is not run by any workflow.
+
 # Explore Code
 
 Explore Code is the unique code of the public Ventusltd repositories, with each git blob counted once
