@@ -1,12 +1,12 @@
 {
- "issued_keys": 100692065134,
- "unissued_keys": 19399281000,
- "address_space": 120091346134,
- "silence_share": 0.1615,
- "commits": 18285,
+ "issued_keys": 101224935837,
+ "unissued_keys": 19434587400,
+ "address_space": 120659523237,
+ "silence_share": 0.1611,
+ "commits": 19083,
  "repositories": 104,
  "first_unix": 1748560273,
- "last_unix": 1796530773,
+ "last_unix": 1796589617,
  "gap_keys_per_second": 600,
  "cap_seconds": 1209600,
  "law": "r = sqrt(key), theta = 2 pi frac(key x 2654435769 / 2^32)"
