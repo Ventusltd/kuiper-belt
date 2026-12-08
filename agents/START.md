@@ -4,7 +4,7 @@ Evidence key before claim. Public default-branch identities, not candidate or pr
 
 Resolve Kuiper > Vedic > Genome Spider > Spider > exact source. Read only the necessary file.
 
-Canonical JSON SHA-256: 83896a077bb2e2ba3f9b608da61d6b65803279fa7a46bafbb176921d0b8ec754
+Canonical JSON SHA-256: d5724db231dc1994b4b9bfc82aa30fbaa3798c552943a84dd46b04e426f15d78
 
 ## Ventusltd/gemini (main)
 Commit: bf5d9f7de72c07ce57ec64864ac5181cc46c8381
@@ -21,20 +21,20 @@ Commit time: 2026-12-07T10:14:37Z
 - index.html | cf1910cfb53034687a6679cf8ffbcc16d5a76f68 | https://github.com/Ventusltd/globalgrid2050/blob/0ccf568cba309c175fd329c7c377a83ffc50baef/index.html | raw: https://raw.githubusercontent.com/Ventusltd/globalgrid2050/0ccf568cba309c175fd329c7c377a83ffc50baef/index.html
 
 ## Ventusltd/gridatlas (main)
-Commit: 1bccceba6ea9f17c746bcaea863063b79352fd9f
-Tree: 5c69d0eef590ea3e4aef76c8590f27962b0ed3de
-Commit time: 2026-12-07T00:10:02Z
+Commit: 6b9a336e832034781ac4593e4f368c4e603db7ec
+Tree: cccd84f73c46d65b5c07d2624058f2e4667bac9b
+Commit time: 2026-12-07T20:09:37Z
 
-- tools/satnav/track/recorder.mjs | e276d7ee32243b731eb4db1cdaf2f720da4c9dbc | https://github.com/Ventusltd/gridatlas/blob/1bccceba6ea9f17c746bcaea863063b79352fd9f/tools/satnav/track/recorder.mjs | raw: https://raw.githubusercontent.com/Ventusltd/gridatlas/1bccceba6ea9f17c746bcaea863063b79352fd9f/tools/satnav/track/recorder.mjs
+- tools/satnav/track/recorder.mjs | e276d7ee32243b731eb4db1cdaf2f720da4c9dbc | https://github.com/Ventusltd/gridatlas/blob/6b9a336e832034781ac4593e4f368c4e603db7ec/tools/satnav/track/recorder.mjs | raw: https://raw.githubusercontent.com/Ventusltd/gridatlas/6b9a336e832034781ac4593e4f368c4e603db7ec/tools/satnav/track/recorder.mjs
 
-- tools/satnav/walk/gate/handoff.mjs | d10d92161c141e360eccf25e3d3221c476fb9503 | https://github.com/Ventusltd/gridatlas/blob/1bccceba6ea9f17c746bcaea863063b79352fd9f/tools/satnav/walk/gate/handoff.mjs | raw: https://raw.githubusercontent.com/Ventusltd/gridatlas/1bccceba6ea9f17c746bcaea863063b79352fd9f/tools/satnav/walk/gate/handoff.mjs
+- tools/satnav/walk/gate/handoff.mjs | d10d92161c141e360eccf25e3d3221c476fb9503 | https://github.com/Ventusltd/gridatlas/blob/6b9a336e832034781ac4593e4f368c4e603db7ec/tools/satnav/walk/gate/handoff.mjs | raw: https://raw.githubusercontent.com/Ventusltd/gridatlas/6b9a336e832034781ac4593e4f368c4e603db7ec/tools/satnav/walk/gate/handoff.mjs
 
 ## Ventusltd/neural-link-between-agents (main)
-Commit: a4b65c9280e2dfc2d6a8e5dee0c1f1a5dd566d6d
-Tree: fcf282ef55c902234fd94bf02bc6c7eccce64b08
-Commit time: 2026-12-07T12:09:49Z
+Commit: 30564ecb77ea8029becc452e03ca9d4ad3f2402b
+Tree: 1e6c3b50567f207ed3d1984263cd3c15dfbb155b
+Commit time: 2026-12-08T01:37:40Z
 
-- SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json | be7343585fa34776159aa278af804edfa1284794 | https://github.com/Ventusltd/neural-link-between-agents/blob/a4b65c9280e2dfc2d6a8e5dee0c1f1a5dd566d6d/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json | raw: https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/a4b65c9280e2dfc2d6a8e5dee0c1f1a5dd566d6d/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json
+- SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json | be7343585fa34776159aa278af804edfa1284794 | https://github.com/Ventusltd/neural-link-between-agents/blob/30564ecb77ea8029becc452e03ca9d4ad3f2402b/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json | raw: https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/30564ecb77ea8029becc452e03ca9d4ad3f2402b/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json
 
 ## Ventusltd/registry_of_all_content_in_repos_and_dependencies (main)
 Commit: 2205a7abf98723f320f00aa4a0f6b648cf7109df
