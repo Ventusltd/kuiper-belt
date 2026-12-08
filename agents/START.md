@@ -4,7 +4,7 @@ Evidence key before claim. Public default-branch identities, not candidate or pr
 
 Resolve Kuiper > Vedic > Genome Spider > Spider > exact source. Read only the necessary file.
 
-Canonical JSON SHA-256: d5724db231dc1994b4b9bfc82aa30fbaa3798c552943a84dd46b04e426f15d78
+Canonical JSON SHA-256: 47c0515895a773f7d3e8d28c66553d03fa886d2bc774c80117213bf9e925e5bb
 
 ## Ventusltd/gemini (main)
 Commit: bf5d9f7de72c07ce57ec64864ac5181cc46c8381
@@ -30,11 +30,11 @@ Commit time: 2026-12-07T20:09:37Z
 - tools/satnav/walk/gate/handoff.mjs | d10d92161c141e360eccf25e3d3221c476fb9503 | https://github.com/Ventusltd/gridatlas/blob/6b9a336e832034781ac4593e4f368c4e603db7ec/tools/satnav/walk/gate/handoff.mjs | raw: https://raw.githubusercontent.com/Ventusltd/gridatlas/6b9a336e832034781ac4593e4f368c4e603db7ec/tools/satnav/walk/gate/handoff.mjs
 
 ## Ventusltd/neural-link-between-agents (main)
-Commit: 30564ecb77ea8029becc452e03ca9d4ad3f2402b
-Tree: 1e6c3b50567f207ed3d1984263cd3c15dfbb155b
-Commit time: 2026-12-08T01:37:40Z
+Commit: c93e5708ae3bfd1373623b6d9b64dd8975cc59e6
+Tree: 3be977fb6fd47c7cdbb296be616e6ff0b5d8d1aa
+Commit time: 2026-12-08T10:27:00Z
 
-- SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json | be7343585fa34776159aa278af804edfa1284794 | https://github.com/Ventusltd/neural-link-between-agents/blob/30564ecb77ea8029becc452e03ca9d4ad3f2402b/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json | raw: https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/30564ecb77ea8029becc452e03ca9d4ad3f2402b/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json
+- SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json | be7343585fa34776159aa278af804edfa1284794 | https://github.com/Ventusltd/neural-link-between-agents/blob/c93e5708ae3bfd1373623b6d9b64dd8975cc59e6/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json | raw: https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/c93e5708ae3bfd1373623b6d9b64dd8975cc59e6/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json
 
 ## Ventusltd/registry_of_all_content_in_repos_and_dependencies (main)
 Commit: 2205a7abf98723f320f00aa4a0f6b648cf7109df
@@ -53,13 +53,13 @@ Commit time: 2026-11-29T20:06:53Z
 - scope/index.html | 2aa21cbeff6219caf2f94cd7b23b59eb32a3f0ff | https://github.com/Ventusltd/satnav/blob/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html | raw: https://raw.githubusercontent.com/Ventusltd/satnav/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html
 
 ## Ventusltd/spiders (main)
-Commit: 50fce6b01475545aa8cd3a4504aee2a67be1c494
-Tree: 186134286edf9fcf8cad0a96279bb1b6a28260f6
-Commit time: 2026-12-07T13:07:51Z
+Commit: 50d269c03c66b28de6c60ee9dda196f4d63a1545
+Tree: f4f5d94b9f8b15f0491974ca7da10299b04a711e
+Commit time: 2026-12-08T04:17:27Z
 
-- AI_NEW_REPO_MEMORY_LOADER.md | 4c62805c441f6aab92015abb154a814f4b742735 | https://github.com/Ventusltd/spiders/blob/50fce6b01475545aa8cd3a4504aee2a67be1c494/AI_NEW_REPO_MEMORY_LOADER.md | raw: https://raw.githubusercontent.com/Ventusltd/spiders/50fce6b01475545aa8cd3a4504aee2a67be1c494/AI_NEW_REPO_MEMORY_LOADER.md
+- AI_NEW_REPO_MEMORY_LOADER.md | 4c62805c441f6aab92015abb154a814f4b742735 | https://github.com/Ventusltd/spiders/blob/50d269c03c66b28de6c60ee9dda196f4d63a1545/AI_NEW_REPO_MEMORY_LOADER.md | raw: https://raw.githubusercontent.com/Ventusltd/spiders/50d269c03c66b28de6c60ee9dda196f4d63a1545/AI_NEW_REPO_MEMORY_LOADER.md
 
-- species/genome-spider/receipts/LATEST.json | a92448e75a6a0832291a0ec32450b776034ce439 | https://github.com/Ventusltd/spiders/blob/50fce6b01475545aa8cd3a4504aee2a67be1c494/species/genome-spider/receipts/LATEST.json | raw: https://raw.githubusercontent.com/Ventusltd/spiders/50fce6b01475545aa8cd3a4504aee2a67be1c494/species/genome-spider/receipts/LATEST.json
+- species/genome-spider/receipts/LATEST.json | a92448e75a6a0832291a0ec32450b776034ce439 | https://github.com/Ventusltd/spiders/blob/50d269c03c66b28de6c60ee9dda196f4d63a1545/species/genome-spider/receipts/LATEST.json | raw: https://raw.githubusercontent.com/Ventusltd/spiders/50d269c03c66b28de6c60ee9dda196f4d63a1545/species/genome-spider/receipts/LATEST.json
 
 ## Ventusltd/vedic- (main)
 Commit: 1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0
