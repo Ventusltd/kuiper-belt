@@ -4,7 +4,7 @@ Evidence key before claim. Public default-branch identities, not candidate or pr
 
 Resolve Kuiper > Vedic > Genome Spider > Spider > exact source. Read only the necessary file.
 
-Canonical JSON SHA-256: c2fc2902003bf04c6bc408a274435483fe7bf7968ddefe472497f0f754f353a9
+Canonical JSON SHA-256: 805c1c60a3a7347945c5936ad3105d3124a96943bb0a977fcde538d140f7520b
 
 ## Ventusltd/gemini (main)
 Commit: bf5d9f7de72c07ce57ec64864ac5181cc46c8381
@@ -53,13 +53,13 @@ Commit time: 2026-11-29T20:06:53Z
 - scope/index.html | 2aa21cbeff6219caf2f94cd7b23b59eb32a3f0ff | https://github.com/Ventusltd/satnav/blob/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html | raw: https://raw.githubusercontent.com/Ventusltd/satnav/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html
 
 ## Ventusltd/spiders (main)
-Commit: 1738854e9edaa71c7022f140ce863d093ae7a1a7
-Tree: aa2117bd28c8dbaa4185055ba440685dde6e9906
-Commit time: 2026-12-09T20:43:28Z
+Commit: 98e941def5f54bd349ac04da193c69198fbea4f7
+Tree: ae9c79619e799ca2c61c97a72f2aecd910611348
+Commit time: 2026-12-10T09:29:39Z
 
-- AI_NEW_REPO_MEMORY_LOADER.md | 4c62805c441f6aab92015abb154a814f4b742735 | https://github.com/Ventusltd/spiders/blob/1738854e9edaa71c7022f140ce863d093ae7a1a7/AI_NEW_REPO_MEMORY_LOADER.md | raw: https://raw.githubusercontent.com/Ventusltd/spiders/1738854e9edaa71c7022f140ce863d093ae7a1a7/AI_NEW_REPO_MEMORY_LOADER.md
+- AI_NEW_REPO_MEMORY_LOADER.md | 4c62805c441f6aab92015abb154a814f4b742735 | https://github.com/Ventusltd/spiders/blob/98e941def5f54bd349ac04da193c69198fbea4f7/AI_NEW_REPO_MEMORY_LOADER.md | raw: https://raw.githubusercontent.com/Ventusltd/spiders/98e941def5f54bd349ac04da193c69198fbea4f7/AI_NEW_REPO_MEMORY_LOADER.md
 
-- species/genome-spider/receipts/LATEST.json | a92448e75a6a0832291a0ec32450b776034ce439 | https://github.com/Ventusltd/spiders/blob/1738854e9edaa71c7022f140ce863d093ae7a1a7/species/genome-spider/receipts/LATEST.json | raw: https://raw.githubusercontent.com/Ventusltd/spiders/1738854e9edaa71c7022f140ce863d093ae7a1a7/species/genome-spider/receipts/LATEST.json
+- species/genome-spider/receipts/LATEST.json | a92448e75a6a0832291a0ec32450b776034ce439 | https://github.com/Ventusltd/spiders/blob/98e941def5f54bd349ac04da193c69198fbea4f7/species/genome-spider/receipts/LATEST.json | raw: https://raw.githubusercontent.com/Ventusltd/spiders/98e941def5f54bd349ac04da193c69198fbea4f7/species/genome-spider/receipts/LATEST.json
 
 ## Ventusltd/vedic- (main)
 Commit: 1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0
