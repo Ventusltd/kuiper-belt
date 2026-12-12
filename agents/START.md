@@ -4,7 +4,7 @@ Evidence key before claim. Public default-branch identities, not candidate or pr
 
 Resolve Kuiper > Vedic > Genome Spider > Spider > exact source. Read only the necessary file.
 
-Canonical JSON SHA-256: 9433b96338a17cc90ad602d7c0921be4c0386ef7107a9a49b7c3120fc49870bd
+Canonical JSON SHA-256: c06c7ff5ad7ca681a70febfcc1583dbab78ac049c3238d78c93f348a48ad1302
 
 ## Ventusltd/gemini (main)
 Commit: bf5d9f7de72c07ce57ec64864ac5181cc46c8381
@@ -21,20 +21,20 @@ Commit time: 2026-12-09T18:10:40Z
 - index.html | cf1910cfb53034687a6679cf8ffbcc16d5a76f68 | https://github.com/Ventusltd/globalgrid2050/blob/6fa82da0fe542fef7e79e339dc3ac7ed4628814b/index.html | raw: https://raw.githubusercontent.com/Ventusltd/globalgrid2050/6fa82da0fe542fef7e79e339dc3ac7ed4628814b/index.html
 
 ## Ventusltd/gridatlas (main)
-Commit: 164521d6d2767aed167f0311522b005c9ea1e445
-Tree: 957b79b9c05e2fd6c66a04fe5ce9ad59c06b5250
-Commit time: 2026-12-09T11:01:41Z
+Commit: 886769a2b7fab0763f48294193e78efad12c4353
+Tree: 17cb47da4df746852af058ad89bc3d5f948c1ed4
+Commit time: 2026-12-12T02:13:50Z
 
-- tools/satnav/track/recorder.mjs | e276d7ee32243b731eb4db1cdaf2f720da4c9dbc | https://github.com/Ventusltd/gridatlas/blob/164521d6d2767aed167f0311522b005c9ea1e445/tools/satnav/track/recorder.mjs | raw: https://raw.githubusercontent.com/Ventusltd/gridatlas/164521d6d2767aed167f0311522b005c9ea1e445/tools/satnav/track/recorder.mjs
+- tools/satnav/track/recorder.mjs | e276d7ee32243b731eb4db1cdaf2f720da4c9dbc | https://github.com/Ventusltd/gridatlas/blob/886769a2b7fab0763f48294193e78efad12c4353/tools/satnav/track/recorder.mjs | raw: https://raw.githubusercontent.com/Ventusltd/gridatlas/886769a2b7fab0763f48294193e78efad12c4353/tools/satnav/track/recorder.mjs
 
-- tools/satnav/walk/gate/handoff.mjs | d10d92161c141e360eccf25e3d3221c476fb9503 | https://github.com/Ventusltd/gridatlas/blob/164521d6d2767aed167f0311522b005c9ea1e445/tools/satnav/walk/gate/handoff.mjs | raw: https://raw.githubusercontent.com/Ventusltd/gridatlas/164521d6d2767aed167f0311522b005c9ea1e445/tools/satnav/walk/gate/handoff.mjs
+- tools/satnav/walk/gate/handoff.mjs | d10d92161c141e360eccf25e3d3221c476fb9503 | https://github.com/Ventusltd/gridatlas/blob/886769a2b7fab0763f48294193e78efad12c4353/tools/satnav/walk/gate/handoff.mjs | raw: https://raw.githubusercontent.com/Ventusltd/gridatlas/886769a2b7fab0763f48294193e78efad12c4353/tools/satnav/walk/gate/handoff.mjs
 
 ## Ventusltd/neural-link-between-agents (main)
-Commit: 96d66ad1274410db056909113053842f052f5d93
-Tree: 9a8becd6755cc822c0a1998057baa752ed04f478
-Commit time: 2026-12-09T14:59:29Z
+Commit: 95a34ae9698cd5f80df7a1e6673cb2119b23a23b
+Tree: aa6e216f1c2f1b54cf04f389db6c52c39d4bd185
+Commit time: 2026-12-11T16:08:18Z
 
-- SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json | be7343585fa34776159aa278af804edfa1284794 | https://github.com/Ventusltd/neural-link-between-agents/blob/96d66ad1274410db056909113053842f052f5d93/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json | raw: https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/96d66ad1274410db056909113053842f052f5d93/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json
+- SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json | be7343585fa34776159aa278af804edfa1284794 | https://github.com/Ventusltd/neural-link-between-agents/blob/95a34ae9698cd5f80df7a1e6673cb2119b23a23b/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json | raw: https://raw.githubusercontent.com/Ventusltd/neural-link-between-agents/95a34ae9698cd5f80df7a1e6673cb2119b23a23b/SESSIONS/2026-12-04-SATNAV-KUIPER-20/STATE.json
 
 ## Ventusltd/registry_of_all_content_in_repos_and_dependencies (main)
 Commit: 2205a7abf98723f320f00aa4a0f6b648cf7109df
@@ -53,13 +53,13 @@ Commit time: 2026-11-29T20:06:53Z
 - scope/index.html | 2aa21cbeff6219caf2f94cd7b23b59eb32a3f0ff | https://github.com/Ventusltd/satnav/blob/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html | raw: https://raw.githubusercontent.com/Ventusltd/satnav/ea69138ca5d5a9632233220e5cbe1cd3f1c83432/scope/index.html
 
 ## Ventusltd/spiders (main)
-Commit: 9dd571c4d54f913921bcd6b535f324ce69d4ac39
-Tree: 0f12e06cad7228991d2ec0b02c0b58e190fa8515
-Commit time: 2026-12-11T05:48:14Z
+Commit: 9d867bdc8c75cf7f9f2c300ce275ef03290df9b5
+Tree: aa5f05ded7e29b194c83d456b1a0728fbd62ddcc
+Commit time: 2026-12-11T23:18:43Z
 
-- AI_NEW_REPO_MEMORY_LOADER.md | 4c62805c441f6aab92015abb154a814f4b742735 | https://github.com/Ventusltd/spiders/blob/9dd571c4d54f913921bcd6b535f324ce69d4ac39/AI_NEW_REPO_MEMORY_LOADER.md | raw: https://raw.githubusercontent.com/Ventusltd/spiders/9dd571c4d54f913921bcd6b535f324ce69d4ac39/AI_NEW_REPO_MEMORY_LOADER.md
+- AI_NEW_REPO_MEMORY_LOADER.md | 4c62805c441f6aab92015abb154a814f4b742735 | https://github.com/Ventusltd/spiders/blob/9d867bdc8c75cf7f9f2c300ce275ef03290df9b5/AI_NEW_REPO_MEMORY_LOADER.md | raw: https://raw.githubusercontent.com/Ventusltd/spiders/9d867bdc8c75cf7f9f2c300ce275ef03290df9b5/AI_NEW_REPO_MEMORY_LOADER.md
 
-- species/genome-spider/receipts/LATEST.json | a92448e75a6a0832291a0ec32450b776034ce439 | https://github.com/Ventusltd/spiders/blob/9dd571c4d54f913921bcd6b535f324ce69d4ac39/species/genome-spider/receipts/LATEST.json | raw: https://raw.githubusercontent.com/Ventusltd/spiders/9dd571c4d54f913921bcd6b535f324ce69d4ac39/species/genome-spider/receipts/LATEST.json
+- species/genome-spider/receipts/LATEST.json | a92448e75a6a0832291a0ec32450b776034ce439 | https://github.com/Ventusltd/spiders/blob/9d867bdc8c75cf7f9f2c300ce275ef03290df9b5/species/genome-spider/receipts/LATEST.json | raw: https://raw.githubusercontent.com/Ventusltd/spiders/9d867bdc8c75cf7f9f2c300ce275ef03290df9b5/species/genome-spider/receipts/LATEST.json
 
 ## Ventusltd/vedic- (main)
 Commit: 1c95ee78c2dd3f1f72c0fd5a5f6e247aaf1624e0
